@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+    <key>CFBundleDisplayName</key><string>Control Pivot</string>
+    <key>NSCameraUsageDescription</key><string>Control Pivot scans your Mac’s pairing code and uses the front camera to track the phone’s movement across a desk. Images stay on your iPhone.</string>
+    <key>NSMotionUsageDescription</key><string>Control Pivot uses the accelerometer to follow desk slides and the gyroscope to point at your Mac from your hand.</string>
+    <key>NSLocalNetworkUsageDescription</key><string>Control Pivot connects directly to your nearby Mac to move its pointer and send remote controls.</string>
+    <key>NSBonjourServices</key><array><string>_controlpivot._tcp</string></array>
+    <key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+    <key>UILaunchScreen</key><dict><key>UIColorName</key><string>LaunchBackground</string></dict>
+    <key>UIApplicationSupportsIndirectInputEvents</key><true/>
+    <key>CFBundleURLTypes</key><array><dict><key>CFBundleURLName</key><string>com.rooftop.controlpivot.pair</string><key>CFBundleURLSchemes</key><array><string>controlpivot</string></array></dict></array>
+</dict></plist>
